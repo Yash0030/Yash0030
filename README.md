@@ -1,39 +1,33 @@
 ![Particle Animation](./name.gif)
 
-<h2 align="center">👋 Hi, I'm Yash</h2>
-<h4 align="center">Undergrad exploring the intersection of AI, Machine Learning, and real-world applications.</h4>
-<h4 align="center">I'm currently pursuing B.Tech in Computer Science (Data Science & Analytics) at IIIT Nagpur.</h4>
-
---- 
-
-Right now, I'm diving deeper into:
-- 🧠 **Agentic AI** and autonomous system design  
-- 🗣️ **LLMs**, prompt engineering, and RAG pipelines  
-- 🤖 **Generative AI** and multimodal applications  
-- 🧮 **Deep learning** foundations and model development
+<h2 align="center">Hi, I'm Yash Saini</h2>
+<h4 align="center">Backend &amp; Agentic AI Engineer building reliable Python, FastAPI, LangGraph, and Redis systems.</h4>
 
 ---
 
-## 🛠 Languages & Tools I Use
+### What I Build
+- **Agentic AI Workflows**: Multi-agent orchestration, human-in-the-loop checkpoints, and verification guardrails with **LangGraph** &amp; **LangChain**.
+- **Backend &amp; Distributed Systems**: Production APIs and real-time services with **FastAPI**, **Python**, **PostgreSQL**, **MongoDB**, and **Redis**.
+- **Full-Stack Delivery**: TypeScript/React frontends, Dockerized deployments, and automated CI test suites.
 
-| Languages | Tools & Libraries | Platforms & APIs |
-|----------|-------------------|------------------------|
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white) | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-333?style=flat) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white) ![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21F?style=flat&logo=huggingface&logoColor=black) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=matplotlib&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-333?style=flat) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=google&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-45A29E?style=flat)
+### Featured Projects
+- [**CuraLink**](https://github.com/Yash0030/CuraLink) — Autonomous personal health record organizer using FastAPI, LangGraph, Playwright, and PostgreSQL.
+- [**CivicPulse**](https://github.com/Yash0030/CivicPulse) — AI civic grievance triage and autonomous dispatch platform using FastAPI, LangGraph, React, and MongoDB.
+- [**FixMyRoad-AI-Agent**](https://github.com/Yash0030/FixMyRoad-AI-Agent) — AI agent-based civic complaint system with Roboflow vision verification and LangGraph workflows.
+- [**Auction-in-RFQ-System**](https://github.com/Yash0030/Auction-in-RFQ-System) — Real-time British Reverse Auction &amp; RFQ bidding platform built with FastAPI, Socket.IO, SQLAlchemy, and React.
 
+---
 
+## Languages &amp; Tools
 
+| Languages | Frameworks &amp; AI | Data &amp; Infrastructure |
+|---|---|---|
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat) ![LangChain](https://img.shields.io/badge/LangChain-333333?style=flat) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) | ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white) |
 
---- 
+---
 
-## 🌐 Connect with Me
+## Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-saini-/)  
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](https://github.com/Yash0030)  
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-saini-/)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](https://github.com/Yash0030)
 [![Gmail](https://img.shields.io/badge/-syash6662@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:syash6662@gmail.com)
-
-
-
-
-
-
-
